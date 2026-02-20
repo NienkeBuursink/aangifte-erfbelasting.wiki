@@ -1,0 +1,7 @@
+# Check-ins
+
+## 16-02-26
+Ik heb vandaag een start gemaakt aan het formulier. De HTML van vragenlijst 1 staat. Nu ben ik de CSS logica aan het toevoegen, zodat vragen wegvallen als je bepaalde radiobuttons klikt. Dit heeft 3,5 uur geduurd. Daarnaast heb ik een half uur een artikel gelezen over Tahoe icons. Wat me vertelde over hoe niet user-vriendelijk Tahoe eigenlijk is. Ik heb geleerd wat de '~' en '+' selectoren doet in CSS. Mila en ik deden de check-in, Mila had de datum van de partnerschapsvoorwaarden in 3 verschillende inputs, wat mij handig leek en ik ook wil doen. Verder hadden we redelijk hetzelfde. Morgen wil ik dat de logica werkt en dat ik een begin onderzoek heb gedaan naar de huisstijl van de NS. 
+
+## 17-02-26
+Ik heb vandaag de logica van het overslaan naar volgende vragen gefixt. Het heeft me erg lang gekost voor dat kleine stukje code, maar het werkt eindelijk! Ik heb de design stijl van de NS gevonden en die al een beetje toegepast op de website. Met een zelfbedachte toevoeging van light en dark mode. Dit heeft mij 6,5 uur gekost. De volgende keer wil ik de upload file knop stylen, ga ik aan de slag met het kiezen en opzetten van het tweede deel van het formulier in HTML, en wil ik de datum v.d. partnerschapsvoorwaarden aanpassen naar een 3-delige input. Ik had met Justin de check-in. Daaruit kwam voor mij het idee om een wat bijzondere input te proberen. Ik dacht zelf aan een handtekening (vraag 4g). Ik wil kijken of dat kan met HTML inputs als basis.
