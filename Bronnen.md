@@ -4,5 +4,6 @@ Maji, U. (z.d.). How to style the Calendar icon in a date input? Stack Overflow.
 Mittal, A. (2022, 1 juni). How to change an attribute value in CSS through JS? Stack Overflow. https://stackoverflow.com/questions/72462390/how-to-change-an-attribute-value-in-css-through-js <br>
 Nederlandse Spoorwegen – Stap je ook in? | NS. (z.d.). Nederlandse Spoorwegen. https://www.ns.nl/ <br>
 Next-sibling combinator - CSS | MDN. (2025, 16 december). https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Next-sibling_combinator <br>
+REGEXR: Learn, build, & Test RegEX. (n.d.). RegExr. https://regexr.com/ <br>
 Tractie Design System — NS Dutch Railways. (z.d.). https://tractie.ns.nl/2e23992f3/p/226ce1-tractie--ns-design-system <br>
 
