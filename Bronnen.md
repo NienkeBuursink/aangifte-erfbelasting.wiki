@@ -1,3 +1,4 @@
+CSS Color Filter generator. (n.d.). https://angel-rs.github.io/css-color-filter-generator/ <br>
 inset - CSS | MDN. (2026, 12 februari). https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/inset <br>
 Maji, U. (z.d.). How to style the Calendar icon in a date input? Stack Overflow. https://stackoverflow.com/questions/76844615/how-to-style-the-calendar-icon-in-a-date-input <br>
 Mittal, A. (2022, 1 juni). How to change an attribute value in CSS through JS? Stack Overflow. https://stackoverflow.com/questions/72462390/how-to-change-an-attribute-value-in-css-through-js <br>
