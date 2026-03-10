@@ -18,5 +18,4 @@ Tractie Design System — NS Dutch Railways. (z.d.). https://tractie.ns.nl/2e239
 
 User. (2012, September 27). Check input value length. Stack Overflow. https://stackoverflow.com/questions/12164751/check-input-value-length <br>
 
-W3Schools.com. (n.d.). https://www.w3schools.com/js/js_type_conversion.asp <br>
 
