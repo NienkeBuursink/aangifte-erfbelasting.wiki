@@ -23,3 +23,6 @@ Vanochtend kwam Rijk van Zanten langs. Ik vond zijn gastcollege erg motiverend! 
 
 ## 10-03-26
 Ik heb vandaag de validatie van het BSN nummer gedaan in JavaScript. Dit vond ik erg leuk om te doen en dat werkt nu! Ik heb ook het idee om maar een vraag per progressive disclosure tegelijk een opacity van 1 te geven. Zo kan je niet alvast een vraag eronder invullen, als dat niet nodig is. Dit werkt bijna, maar er zijn nog twee uitzonderingen die ik niet zo wil. Dit moet ik dus nog aanpassen, ik hoop dit morgen meteen te doen. Ik had de check-out met Melvin.
+
+## Weeksamenvatting
+Deze week vond ik het vooral leuk om de elf-proef te doen in JavaScript. Ik heb in een to-do lijstje duidelijk voor mezelf wat ik nog _moet_ doen, bijv het tabben uit een invalid BSN, een kruisje bij invalide in CSS en de greyed out vragen fixen. In het lijstje heb ik ook dingen staan die daarna nog leuk zijn als ik de tijd heb.
