@@ -26,3 +26,6 @@ Ik heb vandaag de validatie van het BSN nummer gedaan in JavaScript. Dit vond ik
 
 ## Weeksamenvatting
 Deze week vond ik het vooral leuk om de elf-proef te doen in JavaScript. Ik heb in een to-do lijstje duidelijk voor mezelf wat ik nog _moet_ doen, bijv het tabben uit een invalid BSN, een kruisje bij invalide in CSS en de greyed out vragen fixen. In het lijstje heb ik ook dingen staan die daarna nog leuk zijn als ik de tijd heb.
+
+## 16-03-26
+Ik heb vandaag de keuze gemaakt om reportValidity pas aan het einde van het invullen van het formulier te doen, zo kan je nog tabben uit een invalid input.
