@@ -32,3 +32,10 @@ Ik heb vandaag de keuze gemaakt om reportValidity pas aan het einde van het invu
 
 ## 17-03-26
 Ik heb vooral aan CSS gewerkt. En ik heb gekeken naar hoe een local storage werkt. Ik ben van plan om morgen dit nog toe te voegen aan de website. Ik had de check-out met Alisha.
+
+# Eind documentatie
+De website Aangifte Erfbelasting heeft een groot formulier die men kan invullen in plaats van een PDF van de belastingdienst. De site is responsive, met light- en dark mode en heeft een Robuust formulier die zonder JavaScript werkt, maar verbeterd wordt als JavaScript wel aan staat. Als er op een radiobutton wordt geantwoord, wordt of de volgende vraag klikbaar en beter zichtbaar, of valt de rest van de vraag weg. Als er meerdere erfgenamen zijn voor wie geen aangifte gedaan hoeft te worden, heeft de gebruiker de optie om meer personen toe te voegen. Als de gebruiker een BSN invult, wordt de elfproef gedaan om dit te valideren. En als er gegevens tussentijds opgeslagen moeten worden, dan kan dat ook met een local Storage.
+
+Ik vond het erg interessant om te zien hoeveel je eigenlijk met HTML (en CSS) kan doen. Ik dacht dat veel met JavaScript zou moeten, bijv. patterns in inputs, of progressive disclosure. En de toevoegingen in JavaScript vond ik erg uitdagend en leuk om te doen.
+
+Als ik meer tijd had, dan had ik graag nog een requirement check willen doen met Javascript om alle vragen met een display en opacity van 1 required te maken (behalve het tussenvoegsel). Ik wilde ook graag nog de kalender zo maken dat de datum niet in de toekomst kon zijn. 
