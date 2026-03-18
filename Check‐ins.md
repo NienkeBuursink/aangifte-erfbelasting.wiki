@@ -38,4 +38,4 @@ De website Aangifte Erfbelasting heeft een groot formulier die men kan invullen 
 
 Ik vond het erg interessant om te zien hoeveel je eigenlijk met HTML (en CSS) kan doen. Ik dacht dat veel met JavaScript zou moeten, bijv. patterns in inputs, of progressive disclosure. En de toevoegingen in JavaScript vond ik erg uitdagend en leuk om te doen.
 
-Als ik meer tijd had, dan had ik graag nog een requirement check willen doen met Javascript om alle vragen met een display en opacity van 1 required te maken (behalve het tussenvoegsel). Ik wilde ook graag nog de kalender zo maken dat de datum niet in de toekomst kon zijn. 
+Als ik meer tijd had, dan had ik graag nog een requirement check willen doen met Javascript om alle vragen met een display en opacity van 1 required te maken (behalve het tussenvoegsel). Ik wilde ook graag nog de kalender zo maken dat de datum niet in de toekomst kon zijn, en custom error messages toevoegen.
